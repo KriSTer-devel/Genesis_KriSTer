@@ -1,0 +1,23 @@
+{
+  "core_id": "genesis",
+  "krister_repo": "https://github.com/KriSTer-devel/Genesis_KriSTer",
+  "name": "Sega Genesis / Mega Drive",
+  "category": "Console",
+  "upstream_repo": "https://github.com/MiSTer-devel/Genesis_MiSTer.git",
+  "upstream_commit": "adc0c42cfb1fa5d484cc8566767f7d68982bc44a",
+  "template_repo": "https://github.com/KriSTer-devel/Template_KriSTer",
+  "main_repo": "https://github.com/KriSTer-devel/Main_KriSTer",
+  "vivado_tcl": "kv260/build_genesis_kv260.tcl",
+  "rtl_file_count": 20,
+  "pll": {
+    "vco_mhz": 1181.25,
+    "err_pct": 0.0,
+    "mult_f": 23.625,
+    "divclk_divide": 1,
+    "clk0_divide_f": 22.0,
+    "clk1_divide": 11,
+    "clk2_divide": 22
+  },
+  "verification_status": "VERIFIED LIVE HDMI PASS",
+  "hdmi_status": "320x225 @ 59.92 Hz, AXI_ERR=0"
+}
